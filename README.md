@@ -11,3 +11,15 @@ In Python, OOP stands for Object-Oriented Programming. It is a programming parad
 | **Inheritance**              | Allows one class to inherit properties and methods from another class.          | `class Dog(Animal):`                                 |
 | **Polymorphism**             | Allows the same method name to perform different actions for different objects. | `dog.sound()` → `"Bark"`<br>`cat.sound()` → `"Meow"` |
 | **Abstraction**              | Hides implementation details and exposes only essential functionality.          | Using `ABC` and `@abstractmethod`                    |
+
+| **Concept**   | **Purpose**                                         |
+| ------------- | --------------------------------------------------- |
+| Class         | Blueprint for objects                               |
+| Object        | Real-world instance of a class                      |
+| Constructor   | Initializes object data                             |
+| Attribute     | Stores object information                           |
+| Method        | Defines object behavior                             |
+| Encapsulation | Protects and hides data                             |
+| Inheritance   | Reuses code from parent classes                     |
+| Polymorphism  | Enables one interface with multiple implementations |
+| Abstraction   | Hides complexity and shows only essential features  |
